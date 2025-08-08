@@ -1,0 +1,6 @@
+@WhatsAppSeleniumAPI_HostAddress = http://localhost:5072
+
+GET {{WhatsAppSeleniumAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
